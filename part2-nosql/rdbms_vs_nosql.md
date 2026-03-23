@@ -1,0 +1,1 @@
+<content of rdbms_vs_nosql.md>

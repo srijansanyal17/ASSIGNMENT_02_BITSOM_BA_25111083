@@ -1,0 +1,1 @@
+<content of star_schema.sql>
